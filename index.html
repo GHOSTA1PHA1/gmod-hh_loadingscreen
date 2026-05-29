@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090807">
+    <title>Hallowed Hills | Connecting</title>
+    <link rel="preload" href="assets/background.jpg" as="image">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="backdrop" aria-hidden="true">
+        <picture>
+            <source srcset="assets/background.webp" type="image/webp">
+            <img src="assets/background.jpg" alt="">
+        </picture>
+    </div>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="connection-card" aria-label="Server information">
+        <div class="connection-card__brand">HH // ROLEPLAY NETWORK</div>
+        <div class="connection-card__row">
+            <span class="connection-card__label">SERVER</span>
+            <span id="serverName" class="connection-card__value">HALLOWED HILLS</span>
+        </div>
+        <div class="connection-card__row">
+            <span class="connection-card__label">MAP</span>
+            <span id="mapName" class="connection-card__value">RETRIEVING...</span>
+        </div>
+        <div class="connection-card__row">
+            <span class="connection-card__label">MODE</span>
+            <span id="gameMode" class="connection-card__value">ROLEPLAY</span>
+        </div>
+    </header>
+
+    <main class="loading" aria-live="polite">
+        <div class="loading__header">
+            <div>
+                <div id="statusLabel" class="loading__label">CONNECTING TO HALLOWED HILLS</div>
+                <div id="detailText" class="loading__detail">Preparing the road into town...</div>
+            </div>
+            <div id="fileCounter" class="loading__counter">INITIALIZING</div>
+        </div>
+        <div class="progress" role="progressbar" aria-label="Loading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="progressFill" class="progress__fill"></div>
+            <div class="progress__glow"></div>
+        </div>
+        <div class="loading__footer">
+            <p class="tip"><span class="tip__prefix">TIP</span> <span id="tipText">Respect the scene. Build the story.</span></p>
+            <p class="tagline">THE HILLS REMEMBER.</p>
+        </div>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
